@@ -1,3 +1,0 @@
-# Noah
-
-Noah Noah
